@@ -1,8 +1,7 @@
 {
-  "name": "twosplit",
+  "name": "@iflow-mcp/twosplit",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
     "twosplit": "./build/index.js"
